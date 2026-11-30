@@ -55,6 +55,10 @@ Hint - Try to only adapt to Keyboard Keys and shortcuts, example for different d
 - [ ] Learn `pyautogui.locateOnScreen()` - find images
 - [ ] **Project:** Build a simple bot that clicks a button when it appears
 
+Note: Screenshot functionality requires the Pillow module. 
+- MacOS X uses the screencapture command, which comes with the operating system. 
+- Linux (Zorin OS specifically) run `sudo apt install gnome-screenshot`. Linux also needs the scrot command, which can be installed by running `sudo apt-get install scrot`.
+
 ### Week 2: Mini-Project
 - [ ] **Project:** Build a "Desktop Assistant" that: 
   - Opens applications on command
